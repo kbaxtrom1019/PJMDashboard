@@ -1,0 +1,6 @@
+{
+  "name": "PJM GridPulse",
+  "description": "Real-time PJM 5-minute LMP energy pricing and battery dispatch threshold dashboard backed by PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
